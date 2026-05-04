@@ -1,0 +1,4 @@
+requests>=2.31
+chromadb>=0.5
+streamlit>=1.32
+pytest>=8.0
