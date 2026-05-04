@@ -1,5 +1,8 @@
 # Local Wikipedia RAG Assistant
 
+YouTube Link: https://youtu.be/Pgt8Xj1W0JI
+
+
 A fully-local ChatGPT-style assistant that answers questions about famous people and famous places using Wikipedia content and a local LLM. Nothing leaves your machine after the initial Wikipedia download and `ollama pull`.
 
 Built for **BLG483E — Project 3**.
